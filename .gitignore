@@ -32,3 +32,21 @@ Desktop.ini
 
 # Linux
 *~
+
+# Nitro Tiki ESP Studio exclusions
+/backups/
+/storage/backups/
+/logs/
+/exports/
+/secrets/
+*.bin
+*.elf
+*.uf2
+*.bak
+*.pem
+*.key
+*.local
+.env
+.env.*
+!.env.example
+.DS_Store
